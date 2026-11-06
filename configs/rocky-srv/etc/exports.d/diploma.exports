@@ -1,0 +1,1 @@
+/srv/nfs/share 10.0.10.0/24(rw,sync,root_squash,no_subtree_check)

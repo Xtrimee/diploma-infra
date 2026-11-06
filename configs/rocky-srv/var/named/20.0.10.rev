@@ -1,0 +1,10 @@
+$TTL 3600
+@   IN SOA ns1.corp.local. admin.corp.local. (
+        2026110201 3600 900 604800 300 )
+@   IN NS  ns1.corp.local.
+10  IN PTR rocky-srv.corp.local.
+1   IN PTR gw.corp.local.
+2   IN PTR mls1.corp.local.
+3   IN PTR mls2.corp.local.
+11  IN PTR winserver1.corp.local.
+12  IN PTR winserver2.corp.local.
