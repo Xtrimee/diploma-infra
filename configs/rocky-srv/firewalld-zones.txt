@@ -88,6 +88,42 @@ internal
   icmp-blocks: 
   rich rules: 
 
+lab (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens3
+  sources: 
+  services: dhcp dns ftp http nfs ntp
+  ports: 445/tcp 3128/tcp 514/tcp 514/udp 30000-30010/tcp
+  protocols: 
+  forward: no
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+	rule family="ipv4" source address="10.0.20.0/24" port port="2222" protocol="tcp" accept
+	rule family="ipv4" source address="10.0.10.0/24" port port="2222" protocol="tcp" accept
+
+mgmt (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens4
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: no
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+	rule family="ipv4" source address="192.168.178.1" port port="9090" protocol="tcp" accept
+	rule family="ipv4" source address="192.168.178.1" port port="445" protocol="tcp" accept
+	rule family="ipv4" source address="192.168.178.1" port port="80" protocol="tcp" accept
+	rule family="ipv4" source address="192.168.178.1" port port="2222" protocol="tcp" accept
+
 nm-shared
   target: ACCEPT
   icmp-block-inversion: no
@@ -104,13 +140,13 @@ nm-shared
   rich rules: 
 	rule priority="32767" reject
 
-public (active)
+public
   target: default
   icmp-block-inversion: no
-  interfaces: ens3 ens4
+  interfaces: 
   sources: 
   services: dhcp dns ftp http nfs ntp
-  ports: 2222/tcp 514/udp 514/tcp 30000-30010/tcp 445/tcp 3128/tcp
+  ports: 514/udp 514/tcp 30000-30010/tcp 445/tcp 3128/tcp
   protocols: 
   forward: yes
   masquerade: no

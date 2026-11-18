@@ -1,6 +1,6 @@
 $TTL 3600
 @   IN SOA ns1.corp.local. admin.corp.local. (
-        2026110201 ; serial
+        2026111601 ; serial
         3600       ; refresh
         900        ; retry
         604800     ; expire
@@ -14,3 +14,4 @@ mls2       IN A   10.0.20.3
 fw         IN A   10.0.99.2
 winserver1 IN A   10.0.20.11
 winserver2 IN A   10.0.20.12
+rocky-cl   IN A   10.0.10.50

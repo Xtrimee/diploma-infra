@@ -20,6 +20,10 @@ FILES="
 /etc/samba/smb.conf
 /etc/squid/squid.conf
 /etc/squid/blocked.txt
+/etc/prometheus/prometheus.yml
+/etc/systemd/system/prometheus.service
+/etc/systemd/system/node_exporter.service
+/var/named/10.0.10.rev
 /usr/local/sbin/backup.sh
 /usr/local/sbin/collect-cfg.sh
 /usr/local/sbin/wan-on.sh
