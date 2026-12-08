@@ -1,0 +1,44 @@
+UNIT FILE                          STATE   PRESET
+auditd.service                     enabled enabled
+chronyd.service                    enabled enabled
+crond.service                      enabled enabled
+dbus-broker.service                enabled enabled
+dhcpd.service                      enabled disabled
+firewalld.service                  enabled enabled
+getty@.service                     enabled enabled
+gitea.service                      enabled disabled
+irqbalance.service                 enabled enabled
+lvm2-monitor.service               enabled enabled
+microcode.service                  enabled enabled
+named.service                      enabled disabled
+NetworkManager-dispatcher.service  enabled enabled
+NetworkManager-wait-online.service enabled disabled
+NetworkManager.service             enabled enabled
+nfs-server.service                 enabled disabled
+nginx.service                      enabled disabled
+nis-domainname.service             enabled enabled
+node_exporter.service              enabled disabled
+prometheus.service                 enabled disabled
+rpcbind.service                    enabled enabled
+rsyslog.service                    enabled enabled
+selinux-autorelabel-mark.service   enabled enabled
+smb.service                        enabled disabled
+squid.service                      enabled disabled
+sshd.service                       enabled enabled
+sssd.service                       enabled enabled
+systemd-boot-update.service        enabled enabled
+systemd-network-generator.service  enabled enabled
+systemd-pstore.service             enabled enabled
+vsftpd.service                     enabled disabled
+dbus.socket                        enabled enabled
+dm-event.socket                    enabled enabled
+lvm2-lvmpolld.socket               enabled enabled
+rpcbind.socket                     enabled enabled
+sssd-kcm.socket                    enabled enabled
+nfs-client.target                  enabled disabled
+reboot.target                      enabled enabled
+remote-fs.target                   enabled enabled
+dnf-makecache.timer                enabled enabled
+logrotate.timer                    enabled enabled
+
+41 unit files listed.

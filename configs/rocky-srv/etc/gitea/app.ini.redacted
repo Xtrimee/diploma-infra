@@ -1,0 +1,45 @@
+APP_NAME = Diploma Infrastructure Git
+RUN_USER = git
+RUN_MODE = prod
+WORK_PATH = /srv/gitea
+
+[server]
+PROTOCOL = http
+HTTP_ADDR = 127.0.0.1
+HTTP_PORT = 3000
+DOMAIN = rocky-srv.corp.local
+ROOT_URL = https://rocky-srv.corp.local/git/
+DISABLE_SSH = true
+OFFLINE_MODE = true
+APP_DATA_PATH = /srv/gitea/data
+
+[database]
+DB_TYPE = sqlite3
+PATH = /srv/gitea/data/gitea.db
+
+[repository]
+ROOT = /srv/gitea/repos
+DEFAULT_BRANCH = main
+
+[service]
+DISABLE_REGISTRATION = true
+REQUIRE_SIGNIN_VIEW = false
+DEFAULT_KEEP_EMAIL_PRIVATE = true
+
+[security]
+INSTALL_LOCK = true
+SECRET_KEY = <REDACTED>
+INTERNAL_TOKEN = <REDACTED>
+MIN_PASSWORD_LENGTH = 14
+PASSWORD_COMPLEXITY = lower,upper,digit,spec
+
+[oauth2]
+JWT_SECRET = <REDACTED>
+
+[log]
+ROOT_PATH = /srv/gitea/log
+MODE = file
+LEVEL = info
+
+[mailer]
+ENABLED = false

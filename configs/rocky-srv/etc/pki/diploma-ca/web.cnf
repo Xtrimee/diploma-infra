@@ -1,0 +1,13 @@
+[req]
+distinguished_name = dn
+req_extensions = v3
+prompt = no
+[dn]
+C = AZ
+O = Diploma Corp
+CN = rocky-srv.corp.local
+[v3]
+basicConstraints = CA:FALSE
+keyUsage = digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = DNS:rocky-srv.corp.local,DNS:web.corp.local,IP:10.0.20.10,IP:192.168.178.50
