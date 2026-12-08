@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zone>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="2222" protocol="tcp"/>
+    <accept/>
+  </rule>
+</zone>
