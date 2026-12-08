@@ -1,0 +1,33 @@
+Implement Custom Crypto Policy Modules for CIS Benchmark
+Ensure /tmp Located On Separate Partition
+Ensure Active Authselect Profile Includes PAM Modules
+Ensure Password History Is Enforced for the Root User
+Limit Password Reuse: password-auth
+Limit Password Reuse: system-auth
+Set Lockout Time for Failed Password Attempts
+Ensure PAM Enforces Password Requirements - Prevent the Use of Dictionary Words
+Ensure PAM Enforces Password Requirements - Enforce for root User
+Limit the maximum number of sequential characters in passwords
+Ensure PAM Enforces Password Requirements - Minimum Different Categories
+Ensure PAM Enforces Password Requirements - Minimum Length
+Ensure all users last password change date is in the past
+Prevent Login to Accounts With Empty Password
+Ensure Authentication Required for Single User Mode
+Set Interactive Session Timeout
+Ensure the Default Bash Umask is Set Correctly
+Set Boot Loader Password in grub2
+Ensure journald and rsyslog Are Not Active Together
+Install systemd-journal-remote Package
+Configure Firewalld to Restrict Loopback Traffic
+Configure Firewalld to Trust Loopback Traffic
+Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces
+Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces by Default
+Verify nftables Service is Disabled
+Uninstall DHCP Server Package
+Uninstall bind Package
+Uninstall vsftpd Package
+Uninstall nginx Package
+Disable rpcbind Service
+Disable Network File System (nfs)
+Uninstall squid Package
+Uninstall Samba Package

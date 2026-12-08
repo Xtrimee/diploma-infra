@@ -1,0 +1,19 @@
+Implement Custom Crypto Policy Modules for CIS Benchmark
+Ensure Active Authselect Profile Includes PAM Modules
+Limit Password Reuse: password-auth
+Limit Password Reuse: system-auth
+Ensure Authentication Required for Single User Mode
+Set Boot Loader Password in grub2
+Ensure journald and rsyslog Are Not Active Together
+Install systemd-journal-remote Package
+Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces
+Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces by Default
+Add noexec Option to /tmp
+Uninstall DHCP Server Package
+Uninstall bind Package
+Uninstall vsftpd Package
+Uninstall nginx Package
+Disable rpcbind Service
+Disable Network File System (nfs)
+Uninstall squid Package
+Uninstall Samba Package
