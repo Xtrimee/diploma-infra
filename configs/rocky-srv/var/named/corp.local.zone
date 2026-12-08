@@ -1,6 +1,6 @@
 $TTL 3600
 @   IN SOA ns1.corp.local. admin.corp.local. (
-        2026111601 ; serial
+        2026120401 ; serial
         3600       ; refresh
         900        ; retry
         604800     ; expire
@@ -15,3 +15,9 @@ fw         IN A   10.0.99.2
 winserver1 IN A   10.0.20.11
 winserver2 IN A   10.0.20.12
 rocky-cl   IN A   10.0.10.50
+
+ad             IN NS  winserver1.ad.corp.local.
+winserver1.ad  IN A   10.0.20.11
+web     IN CNAME rocky-srv
+mail    IN A     10.0.20.10
+@       IN MX 10 mail.corp.local.

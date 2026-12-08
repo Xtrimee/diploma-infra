@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zone target="ACCEPT">
+  <short>Trusted</short>
+  <description>All network connections are accepted.</description>
+  <rule family="ipv4">
+    <source address="127.0.0.1"/>
+    <destination address="127.0.0.1" invert="True"/>
+    <drop/>
+  </rule>
+  <rule family="ipv6">
+    <source address="::1"/>
+    <destination address="::1" invert="True"/>
+    <drop/>
+  </rule>
+  <interface name="lo"/>
+  <forward/>
+</zone>

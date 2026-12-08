@@ -1,0 +1,16 @@
+
+#
+# /etc/fstab
+# Created by anaconda on Thu Oct 29 05:19:43 2026
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk/'.
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info.
+#
+# After editing this file, run 'systemctl daemon-reload' to update systemd
+# units generated from this file.
+#
+/dev/mapper/rlm_rocky--srv-root /                       xfs     defaults        0 0
+UUID=86517de2-ea0b-4428-83b0-90d28abd610a /boot                   xfs     defaults        0 0
+/dev/mapper/rlm_rocky--srv-swap none                    swap    defaults        0 0
+tmpfs /dev/shm tmpfs defaults,nodev,nosuid,noexec 0 0
+tmpfs /tmp tmpfs defaults,nodev,nosuid,noexec,size=2G 0 0

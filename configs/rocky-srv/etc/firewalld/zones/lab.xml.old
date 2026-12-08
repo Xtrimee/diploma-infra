@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zone>
+  <service name="dns"/>
+  <service name="dhcp"/>
+  <service name="ntp"/>
+  <service name="http"/>
+  <service name="ftp"/>
+  <service name="nfs"/>
+  <port port="445" protocol="tcp"/>
+  <port port="3128" protocol="tcp"/>
+  <port port="514" protocol="tcp"/>
+  <port port="514" protocol="udp"/>
+  <port port="30000-30010" protocol="tcp"/>
+  <rule family="ipv4">
+    <source address="10.0.10.0/24"/>
+    <port port="2222" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="10.0.20.0/24"/>
+    <port port="2222" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="10.0.1.0/29"/>
+    <service name="ntp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="10.0.1.0/29"/>
+    <port port="514" protocol="udp"/>
+    <accept/>
+  </rule>
+</zone>

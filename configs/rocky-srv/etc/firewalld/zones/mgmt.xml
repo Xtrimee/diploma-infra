@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zone>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="445" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="9090" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="2222" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="80" protocol="tcp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.201"/>
+    <port port="514" protocol="udp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.202"/>
+    <port port="514" protocol="udp"/>
+    <accept/>
+  </rule>
+  <rule family="ipv4">
+    <source address="192.168.178.1"/>
+    <port port="443" protocol="tcp"/>
+    <accept/>
+  </rule>
+</zone>

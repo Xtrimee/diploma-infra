@@ -1,0 +1,25 @@
+# rocky-srv state, 2026-12-08 14:00 +04
+
+## OS
+Rocky Linux release 9.8 (Blue Onyx)
+5.14.0-687.53.1.el9_8.x86_64
+
+## SELinux
+SELinux status:                 enabled
+SELinuxfs mount:                /sys/fs/selinux
+SELinux root directory:         /etc/selinux
+Loaded policy name:             targeted
+Current mode:                   enforcing
+Mode from config file:          enforcing
+Policy MLS status:              enabled
+Policy deny_unknown status:     allowed
+Memory protection checking:     actual (secure)
+Max kernel policy version:      33
+
+## Addresses
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens3             UP             10.0.20.10/24 fe80::52f3:5aff:fe00:f00/64 
+ens4             UP             192.168.178.50/24 fe80::52f3:5aff:fe00:f01/64 
+default via 10.0.20.1 dev ens3 proto static metric 100 
+10.0.20.0/24 dev ens3 proto kernel scope link src 10.0.20.10 metric 100 
+192.168.178.0/24 dev ens4 proto kernel scope link src 192.168.178.50 metric 101 

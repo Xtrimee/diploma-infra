@@ -1,0 +1,10 @@
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                  
+udp   UNCONN 0      0            0.0.0.0:111       0.0.0.0:*    users:(("rpcbind",pid=705,fd=5),("systemd",pid=1,fd=36))
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*    users:(("chronyd",pid=744,fd=5))                        
+udp   UNCONN 0      0               [::]:111          [::]:*    users:(("rpcbind",pid=705,fd=7),("systemd",pid=1,fd=38))
+udp   UNCONN 0      0              [::1]:323          [::]:*    users:(("chronyd",pid=744,fd=6))                        
+tcp   LISTEN 0      128          0.0.0.0:2222      0.0.0.0:*    users:(("sshd",pid=818,fd=7))                           
+tcp   LISTEN 0      4096         0.0.0.0:111       0.0.0.0:*    users:(("rpcbind",pid=705,fd=4),("systemd",pid=1,fd=35))
+tcp   LISTEN 0      4096               *:9100            *:*    users:(("node_exporter",pid=856,fd=3))                  
+tcp   LISTEN 0      128             [::]:2222         [::]:*    users:(("sshd",pid=818,fd=8))                           
+tcp   LISTEN 0      4096            [::]:111          [::]:*    users:(("rpcbind",pid=705,fd=6),("systemd",pid=1,fd=37))

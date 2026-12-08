@@ -1,0 +1,15 @@
+[Unit]
+Description=Gitea Git server
+After=network.target
+
+[Service]
+Type=simple
+User=git
+Group=git
+WorkingDirectory=/srv/gitea
+Environment=USER=git HOME=/home/git GITEA_WORK_DIR=/srv/gitea TMPDIR=/srv/gitea/tmp
+ExecStart=/usr/local/bin/gitea web --config /etc/gitea/app.ini
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

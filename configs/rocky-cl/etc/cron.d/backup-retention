@@ -1,0 +1,1 @@
+30 3 * * * root find /home/bkrecv/rocky-srv -type f -mtime +30 -delete

@@ -49,6 +49,9 @@ SECRET_PATTERNS = [
     (re.compile(r"^(\s*ip ftp password(?: \d+)?) \S+", re.M), r"\1 <REDACTED>"),
     (re.compile(r"^(\s*(?:snmp-server community) )\S+", re.M), r"\1<REDACTED>"),
     (re.compile(r"^(\s*(?:key-string|password|authentication-key \d+ md5)(?: \d+)?) \S+", re.M), r"\1 <REDACTED>"),
+    # IPsec / IKE pre-shared keys (crypto ikev2 keyring, crypto isakmp key)
+    (re.compile(r"^(\s*pre-shared-key(?: (?:local|remote))?(?: \d+)?) \S+", re.M), r"\1 <REDACTED>"),
+    (re.compile(r"^(\s*crypto isakmp key(?: \d+)?) \S+", re.M), r"\1 <REDACTED>"),
 ]
 
 
@@ -145,6 +148,9 @@ def make_baseline(name, user, user_pw, enable_pw):
         " exec-timeout 10 0",
         "exit",
     ]
+    if dev["role"] in ("switch", "mls"):
+        # firewall is the gateway: no L3 on the switches, they only need a default gateway
+        cmds += ["no ip routing", "ip default-gateway 10.0.1.1"]
     if dev["mgmt_if"]:  # nodes in the management VLAN can reach NTP/syslog through the firewall
         cmds += [
             f"ntp server {NTP_SERVER}",

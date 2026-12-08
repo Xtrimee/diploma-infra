@@ -2,3 +2,11 @@
 *.key
 *.pem
 secrets/
+
+*.key
+*.ppk
+*.pem
+id_*
+!*.pub
+*.tar.gz
+secrets/
